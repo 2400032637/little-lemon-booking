@@ -68,3 +68,18 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Little Lemon Table Booking App
+
+A responsive and accessible React app for booking tables at the Little Lemon restaurant.
+
+## 🧠 Features
+- Validated booking form (name, date, time, guests, occasion)
+- Accessibility tags (aria-label, semantic HTML)
+- Unit tests (Jest + React Testing Library)
+- Responsive, mobile-friendly design
+
+## ⚙️ Setup Instructions
+1. Clone this repository  
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/little-lemon-booking.git
+
